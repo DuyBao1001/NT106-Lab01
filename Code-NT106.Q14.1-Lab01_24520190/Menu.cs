@@ -46,5 +46,29 @@ namespace Code_NT106.Q14._1_Lab01_24520190
             Bai04 f = new Bai04();
             f.Show();
         }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+            Bai05 f = new Bai05();
+            f.Show();
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+            Bai06 f = new Bai06();
+            f.Show();
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+            Bai07 f = new Bai07();
+            f.Show();
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+            Bai08 f = new Bai08();
+            f.Show();
+        }
     }
 }
